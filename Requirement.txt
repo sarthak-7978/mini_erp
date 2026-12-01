@@ -1,0 +1,80 @@
+1. Main modules and functionalities
+1. Admin Panel
+
+Admin Dashboard
+- Total students
+- Total faculty
+- Total courses
+- Quick overview of college activities
+
+
+Student Management
+- Add new students.
+- View all students.
+- Update student details.
+- Delete student records.
+- Assign students to courses.
+
+Faculty Management
+- Add faculty members.
+- View faculty list.
+- Update faculty details.
+- Assign faculty to subjects.
+
+Course & Subject Management
+- Add courses (MCA, BCA, B.Tech).
+- Add subjects under courses.
+- Assign subjects to semesters.
+
+Notice Management
+- Publish notices.
+- Edit or delete notices.
+- Students and faculty can view notices.
+
+
+2. Faculty Panel
+
+Faculty Dashboard
+- Assigned subjects
+- Total students
+- Recent notices
+
+
+Attendance Management
+- View assigned students.
+- Mark students as Present or Absent.
+- View attendance records.
+- View attendance percentage.
+
+Marks Management
+- Enter student marks.
+- Update marks.
+- View marks of students in assigned subjects.
+
+Student Management
+- View students assigned to their subjects.
+- View basic student information.
+
+
+3. Student Panel
+
+Student Dashboard
+- Personal profile
+- Course and semester details
+- Recent notices
+
+Academic Details
+- View enrolled courses.
+- View subjects.
+- View semester details.
+
+Attendance
+- View attendance subject-wise.
+- View attendance percentage.
+
+Results
+- View subject-wise marks.
+- View total marks and grades.
+
+Notices
+- View notices published by admin.
